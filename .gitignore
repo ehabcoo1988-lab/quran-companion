@@ -33,6 +33,9 @@ yarn-error.*
 # local env files
 .env*.local
 
+# Claude Code session-local state (not project config)
+.claude/scheduled_tasks.lock
+
 # typescript
 *.tsbuildinfo
 
